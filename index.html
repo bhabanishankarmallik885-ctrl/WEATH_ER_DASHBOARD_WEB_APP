@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>☀️ Weather Dashboard 🌧️</h1>
+    <div class="search-section">
+      <input type="text" id="city-input" placeholder="Enter city name" />
+      <button id="search-btn">Search</button>
+    </div>
+
+    <p id="error-message" class="hidden">City not found. Please try again.</p>
+
+    <div id="weather-data" class="hidden">
+      <h2>Current Weather in <span id="city-name"></span></h2>
+      <p id="date"></p>
+      <div class="main-info">
+        <img id="weather-icon" src="" alt="Weather Icon" />
+        <p class="temperature"><span id="temp"></span>°C</p>
+      </div>
+      <div class="details">
+        <p>Condition: <span id="condition"></span></p>
+        <p>Humidity: <span id="humidity"></span>%</p>
+        <p>Wind Speed: <span id="wind-speed"></span> km/h</p>
+      </div>
+    </div>
+
+    <div id="forecast-section" class="hidden">
+      <h2>5-Day Forecast</h2>
+      <div id="forecast-cards" class="forecast-grid"></div>
+    </div>
+  </div>
+  <div class="city-comparison">
+  <h2>🌆 Multi-City Weather Comparison</h2>
+  <input type="text" id="city1" placeholder="Enter first city">
+  <input type="text" id="city2" placeholder="Enter second city">
+  <input type="text" id="city3" placeholder="Enter third city (optional)">
+  <button id="compareBtn">Compare</button>
+</div>
+<canvas id="comparisonChart"></canvas>
+
+
+<div id="comparisonResults" class="results-table"></div>
+
+  <label class="switch">
+  <input type="checkbox" id="farmerModeToggle">
+  <span class="slider round"></span>
+</label>
+<span>Farmer/Agriculture Mode</span>
+<div id="farmerInfo" class="weather-card"></div>
+
+
+
+  <script src="script.js"></script>
+  
+
+</body>
+</html>
+
